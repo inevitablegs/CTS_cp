@@ -1,0 +1,65 @@
+QSS styles for the application's UI, defining the look and feel.
+
+QWidget {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: #333;
+}
+
+QMainWindow {
+    background-color: #f0f0f0;
+}
+
+QPushButton {
+    background-color: #0078d7;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+QPushButton:hover {
+    background-color: #0056a1;
+}
+
+QLineEdit {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 5px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #0078d7;
+}
+
+QTextEdit {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 5px;
+}
+
+QTextEdit:focus {
+    border: 1px solid #0078d7;
+}
+
+QMenuBar {
+    background-color: #0078d7;
+    color: white;
+}
+
+QMenuBar::item {
+    background: transparent;
+}
+
+QMenuBar::item:selected {
+    background: #0056a1;
+}
+
+QStatusBar {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+QSystemTrayIcon {
+    background-color: #0078d7;
+}
